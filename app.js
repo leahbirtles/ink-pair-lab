@@ -28,6 +28,7 @@ function update() {
     results.append(term, definition);
   }
   row("Contrast", ratio.toFixed(3) + ":1");
+  row("AA normal text", ratio >= 4.5 ? "Pass" : "Fail");
 }
 
 update();
