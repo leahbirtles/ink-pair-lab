@@ -29,6 +29,7 @@ function update() {
   }
   row("Contrast", ratio.toFixed(3) + ":1");
   row("AA normal text", ratio >= 4.5 ? "Pass" : "Fail");
+  row("AA large text", ratio >= 3 ? "Pass" : "Fail");
 }
 
 update();
