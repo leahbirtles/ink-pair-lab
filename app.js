@@ -31,6 +31,7 @@ function update() {
   row("AA normal text", ratio >= 4.5 ? "Pass" : "Fail");
   row("AA large text", ratio >= 3 ? "Pass" : "Fail");
   row("AAA normal text", ratio >= 7 ? "Pass" : "Fail");
+  row("AAA large text", ratio >= 4.5 ? "Pass" : "Fail");
 }
 
 update();
