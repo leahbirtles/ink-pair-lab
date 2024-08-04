@@ -32,6 +32,7 @@ function update() {
   row("AA large text", ratio >= 3 ? "Pass" : "Fail");
   row("AAA normal text", ratio >= 7 ? "Pass" : "Fail");
   row("AAA large text", ratio >= 4.5 ? "Pass" : "Fail");
+  row("CSS", "color: " + ink + "; background: " + paper + ";");
 }
 
 update();
