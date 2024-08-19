@@ -34,5 +34,6 @@ function update() {
   row("AAA large text", ratio >= 4.5 ? "Pass" : "Fail");
   row("CSS", "color: " + ink + "; background: " + paper + ";");
 }
+for (const input of controls) input.addEventListener("input", update);
 
 update();
