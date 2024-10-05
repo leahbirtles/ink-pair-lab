@@ -33,6 +33,11 @@ function update() {
   row("AAA normal text", ratio >= 7 ? "Pass" : "Fail");
   row("AAA large text", ratio >= 4.5 ? "Pass" : "Fail");
   row("CSS", "color: " + ink + "; background: " + paper + ";");
+
+  preview.style.background = paper;
+  preview.style.color = ink;
+  preview.innerHTML =
+    "<strong>Morning edition</strong><p>Fresh stories from the coast.</p>";
 }
 for (const input of controls) input.addEventListener("input", update);
 
