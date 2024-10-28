@@ -1,0 +1,6 @@
+strong {
+  font: bold 2rem Georgia;
+}
+#preview {
+  border: 1px solid currentColor;
+}
