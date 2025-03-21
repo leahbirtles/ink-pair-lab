@@ -4,3 +4,10 @@ strong {
 #preview {
   border: 1px solid currentColor;
 }
+body {
+  --accent: #5633b6;
+  background: #eeeaff;
+  color: #242324;
+  font: 1rem/1.5 system-ui;
+  margin: 0;
+}
