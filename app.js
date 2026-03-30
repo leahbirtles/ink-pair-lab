@@ -2,6 +2,8 @@ const controls = [...document.querySelectorAll("input")];
 const results = document.querySelector("dl");
 const preview = document.querySelector("#preview");
 function update() {
+  document.querySelector('[role="status"]').textContent = "";
+
   const [ink, paper] = controls.map((input) =>
     input.type === "color" ? input.value : input.valueAsNumber,
   );
