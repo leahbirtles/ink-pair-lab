@@ -7,3 +7,9 @@ Commit dates show a synthetic demo history. They do not record actual developmen
 ## Run locally
 
 Open `index.html` in a modern browser. No build or network connection required.
+
+## Using Ink Pair
+
+Choose a preset or edit the fields. Reset restores the opening example. Copy results uses the browser clipboard when available.
+
+Thresholds use unrounded luminance ratios for opaque sRGB colors. Large text means 18pt regular or 14pt bold and above.
