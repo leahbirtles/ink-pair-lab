@@ -15,6 +15,11 @@ try {
   for (const [index, value] of ["#000000", "#ffffff"].entries())
     await inputs.nth(index).fill(String(value));
   assert.ok((await rows.innerText()).includes("21.000:1"));
+  await page.getByRole("button", { name: "Ocean", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["#ffffff", "#064d66"],
+  );
 } finally {
   await browser.close();
 }
