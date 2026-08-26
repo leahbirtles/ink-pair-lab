@@ -20,6 +20,11 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["#ffffff", "#064d66"],
   );
+  await page.getByRole("button", { name: "Apricot", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["#341b11", "#ffc790"],
+  );
 } finally {
   await browser.close();
 }
