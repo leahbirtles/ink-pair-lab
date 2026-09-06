@@ -25,6 +25,11 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["#341b11", "#ffc790"],
   );
+  await page.getByRole("button", { name: "Fog", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["#777777", "#eeeeee"],
+  );
 } finally {
   await browser.close();
 }
