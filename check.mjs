@@ -30,6 +30,11 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["#777777", "#eeeeee"],
   );
+  await page.getByRole("button", { name: "Signal", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["#111111", "#eeff55"],
+  );
 } finally {
   await browser.close();
 }
