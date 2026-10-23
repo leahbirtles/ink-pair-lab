@@ -35,6 +35,8 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["#111111", "#eeff55"],
   );
+  await page.locator("#reset").click();
+  assert.ok((await rows.innerText()).includes("16.293"));
 } finally {
   await browser.close();
 }
